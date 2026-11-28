@@ -1,0 +1,15 @@
+# Keep the Docker image small; app doesn't need these at runtime
+.git
+.gitignore
+.cursor
+.cursorignore
+Sample_Data
+node_modules
+.env
+.env.local
+uploads
+tmp
+temp
+*.log
+README.md
+.dockerignore

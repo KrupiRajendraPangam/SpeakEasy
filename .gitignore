@@ -1,0 +1,31 @@
+# Secrets - never commit real keys
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Large local datasets (not for the public repo)
+Sample_Data/
+
+# Temp uploads / eval scratch (privacy: no audio kept)
+uploads/
+tmp/
+temp/
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Cursor - local only (not for GitHub / reviewers)
+.cursor/
+.cursorignore
+
+# Editor local state
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
