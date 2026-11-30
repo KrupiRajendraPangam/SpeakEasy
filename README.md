@@ -174,13 +174,12 @@ Extra short clips on Google Drive so one can try **Upload audio** with cases oth
 This is a **prototype**. Getting first-hand classroom dysarthric speech for this use case is difficult. The bundled clips are short English excerpts from the public **Indian English Dysarthric Speech** dataset (IIT Madras SMT Lab / BHASHINI distribution, CC BY 4.0) — **one male speaker** — used only as a sanity-check demo. They are **not** classroom recordings, not training data, and not evidence of general accuracy. Next step: evaluate on real school/therapist audio with consent.
 
 **Original / catalog source (AIKosh):**  
-[https://aikosh.indiaai.gov.in/](https://aikosh.indiaai.gov.in/)  
-
-Search on AIKosh for **Indian English Dysarthric Speech** (IIT Madras). Dataset pages on AIKosh may require login to download the full set; we only ship three short excerpts in this repo.
+[Indian English Dysarthric Speech dataset](https://aikosh.indiaai.gov.in/home/datasets/details/indian_english_dysarthric_speech_dataset.html)  
+(SMT Lab, IIT Madras / Digital India BHASHINI Division, CC BY 4.0 — one male speaker, ~8.5 minutes / 73 English sentences). We only ship three short excerpts in this repo.
 
 **Paper to cite:**  
 Prakash, Reddy and Murthy, “Improvement of Continuous Dysarthric Speech Quality,” SLPAT 2016:  
-[https://www.isca-archive.org/slpat_2016/prakash16_slpat.pdf](https://www.isca-archive.org/slpat_2016/prakash16_slpat.pdf)  
+[https://www.iitm.ac.in/donlab/indictts/downloads/SLPAT16.pdf](https://www.iitm.ac.in/donlab/indictts/downloads/SLPAT16.pdf)  
 
 ## Privacy
 
