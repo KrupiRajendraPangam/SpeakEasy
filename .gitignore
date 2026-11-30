@@ -5,6 +5,12 @@
 
 # Dependencies
 node_modules/
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
 
 # Large local datasets (not for the public repo)
 Sample_Data/
@@ -23,6 +29,10 @@ Desktop.ini
 # Cursor - local only (not for GitHub / reviewers)
 .cursor/
 .cursorignore
+
+# Agent skills (local installs; not part of the SpeakEasy app)
+.agents/
+skills-lock.json
 
 # Editor local state
 .vscode/*

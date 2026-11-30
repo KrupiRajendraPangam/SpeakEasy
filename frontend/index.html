@@ -1,0 +1,87 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpeakEasy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>SpeakEasy</h1>
+    <div class="controls">
+      <label>Language
+        <select id="lang" aria-label="Language">
+          <option value="en-IN">English</option>
+          <option value="hi-IN">हिन्दी</option>
+          <option value="mr-IN">मराठी</option>
+        </select>
+      </label>
+      <label>STT mode
+        <select id="stt-mode" aria-label="Speech recognition mode">
+          <option value="transcribe" selected>Transcribe</option>
+          <option value="codemix">Code-mix</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <p id="stt-mode-help" class="subtle">
+    <strong>Transcribe:</strong> keep the same language as spoken (best for these English samples).
+    <strong>Code-mix:</strong> allow mixed English + Hindi/Marathi in one line (useful for real Indian classroom speech).
+    Default is Transcribe (best for English demo clips). Switch to Code-mix for mixed English + Hindi/Marathi speech.
+  </p>
+
+  <p id="greeting">Tap and speak. I'll help.</p>
+  <div id="notice" role="status" aria-live="polite"></div>
+
+  <section id="screen-speak">
+    <button id="speak" aria-label="Speak">🎤<span>Speak</span></button>
+    <div id="raw" aria-live="polite"></div>
+    <div id="replay" class="hidden" aria-label="Audio replay">
+      <p id="replay-label" class="subtle"></p>
+      <audio id="replay-audio" controls></audio>
+      <button type="button" class="secondary" id="replay-clear">Clear audio</button>
+    </div>
+    <div class="row">
+      <button class="secondary" id="record-btn">Record audio</button>
+      <button class="secondary" id="upload-btn">Upload audio</button>
+      <input id="upload-input" type="file" accept="audio/*,.wav,.mp3,.m4a,.webm,.ogg" class="hidden" aria-label="Upload audio file">
+    </div>
+    <p id="stt-note" class="subtle"></p>
+    <section id="samples" aria-label="Demo audio samples">
+      <h2 class="samples-title">Try a sample</h2>
+      <p id="samples-note" class="subtle">
+        Prototype demo: English dysarthric speech from a public dataset (one male speaker).
+        Real classroom audio for this use case is hard to obtain; testing with school data is next.
+        Not a claim of accuracy — compare Heard vs ground truth on each card.
+        Without an API key, Try sample uses a <strong>cached Saaras transcript</strong> from our test run (not live STT), then offline interpret.
+      </p>
+      <div id="samples-list"></div>
+    </section>
+  </section>
+
+  <section id="screen-options" class="hidden">
+    <h2>Which one did you mean?</h2>
+    <div id="options"></div>
+    <button class="secondary" id="none">None of these</button>
+    <div id="edit" class="hidden">
+      <input id="edit-input" type="text" aria-label="Type what you meant" placeholder="Type what you meant">
+      <button id="edit-ok">Use this</button>
+    </div>
+    <button class="secondary" id="retry">Try speaking again</button>
+  </section>
+
+  <section id="screen-output" class="hidden">
+    <div id="big"></div>
+    <div class="row">
+      <button id="say">🔊 Say it aloud</button>
+      <button class="secondary" id="done">Done</button>
+    </div>
+  </section>
+
+  <footer id="status"></footer>
+</main>
+<script src="app.js?v=noquick"></script>
+</body>
+</html>

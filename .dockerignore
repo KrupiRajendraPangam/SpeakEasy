@@ -1,8 +1,9 @@
-# Keep the Docker image small; app doesn't need these at runtime
 .git
 .gitignore
 .cursor
 .cursorignore
+.agents
+skills-lock.json
 Sample_Data
 node_modules
 .env
@@ -12,4 +13,12 @@ tmp
 temp
 *.log
 README.md
+docs
+scripts
+tests
+public
+server.js
+__pycache__
+*.pyc
+.pytest_cache
 .dockerignore

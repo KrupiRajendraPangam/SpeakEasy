@@ -2,8 +2,16 @@ services:
   speakeasy:
     build: .
     ports:
-      - "3000:3000"
+      # Host 3001 — local 3000 is often taken by other apps (e.g. DokyKYC).
+      - "3001:3000"
     environment:
-      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
-      - ANTHROPIC_MODEL=${ANTHROPIC_MODEL:-claude-haiku-5-5}
+      - SARVAM_API_KEY=${SARVAM_API_KEY:-}
+      - LITELLM_MODEL=${LITELLM_MODEL:-sarvam/sarvam-105b-conversations}
+      - LLM_TIMEOUT_SEC=${LLM_TIMEOUT_SEC:-8}
+      - LLM_MAX_TOKENS=${LLM_MAX_TOKENS:-500}
+      - LLM_SESSION_CAP=${LLM_SESSION_CAP:-100}
+      - SARVAM_STT_MODEL=${SARVAM_STT_MODEL:-saaras:v4}
+      - SARVAM_STT_MODE=${SARVAM_STT_MODE:-transcribe}
+      - STT_TIMEOUT_SEC=${STT_TIMEOUT_SEC:-30}
+      - PORT=3000
     restart: unless-stopped

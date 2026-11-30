@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sample_01",
+    "file": "sample_01.wav",
+    "label": "Sample 1 (arctic_a0005)",
+    "transcript": "Will we again forget it.",
+    "ground_truth": "Will we again forget it.",
+    "cached_transcript": "Will be again, forget it.",
+    "cached_note": "Cached Saaras saaras:v4 / transcribe (en-IN) from our test run — not live STT without a key."
+  },
+  {
+    "id": "sample_02",
+    "file": "sample_02.wav",
+    "label": "Sample 2 (arctic_a0008)",
+    "transcript": "Gad, your letter came just in time.",
+    "ground_truth": "Gad, your letter came just in time.",
+    "cached_transcript": "Gad, your letter came just in time.",
+    "cached_note": "Cached Saaras saaras:v4 / transcribe (en-IN) from our test run — not live STT without a key."
+  },
+  {
+    "id": "sample_03",
+    "file": "sample_03.wav",
+    "label": "Sample 3 (arctic_a0018)",
+    "transcript": "There was a change now.",
+    "ground_truth": "There was a change now.",
+    "cached_transcript": "There was a change now.",
+    "cached_note": "Cached Saaras saaras:v4 / transcribe (en-IN) from our test run — not live STT without a key."
+  }
+]
